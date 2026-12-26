@@ -1,0 +1,1215 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chhatrapati Shivaji Maharaj (1630–1680) | Architect of Hindavi Swarajya</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cinzel, Inter, Noto Sans Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            maroon: '#5C1118',
+            basalt: '#3A090E',
+            cream: '#FAF3E8',
+            sahyadri: '#1E4620',
+            sahyadriDark: '#143316',
+            parchment: '#F5F2EB',
+            gold: '#C9A227',
+            goldLight: '#F3DC86',
+            ink: '#231815'
+          },
+          fontFamily: {
+            cinzel: ['Cinzel', 'serif'],
+            inter: ['Inter', 'sans-serif'],
+            devanagari: ['"Noto Sans Devanagari"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==========================================================================
+       CUSTOM HERITAGE ANIMATIONS & UTILITIES
+       ========================================================================== */
+    body {
+      background-color: #FAF3E8;
+      color: #231815;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Pre-loader Rajmudra gentle rotation & fade */
+    @keyframes sealIntro {
+      0% { transform: scale(0.84) rotate(-14deg); opacity: 0; }
+      100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    }
+    .animate-seal-intro {
+      animation: sealIntro 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Continuous Announcement Marquee */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
+    }
+    .animate-marquee {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 34s linear infinite;
+    }
+    .animate-marquee:hover {
+      animation-play-state: paused;
+    }
+
+    /* Animated Gold Underline on Navbar Links */
+    .nav-gold-link {
+      position: relative;
+    }
+    .nav-gold-link::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 0%;
+      height: 2px;
+      background: linear-gradient(90deg, #C9A227, #5C1118);
+      transition: width 0.25s ease;
+    }
+    .nav-gold-link:hover::after {
+      width: 100%;
+    }
+
+    /* Staggered Hero & Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.75s ease-out, transform 0.75s ease-out;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Flickering Brass Samai Flame & Warm Ambient Halo */
+    @keyframes flickerFlame {
+      0%, 100% { transform: scaleY(1) scaleX(1) rotate(-1deg); opacity: 0.94; }
+      50% { transform: scaleY(1.13) scaleX(0.93) rotate(1.5deg); opacity: 1; }
+    }
+    .animate-flicker-flame {
+      animation: flickerFlame 1.35s ease-in-out infinite;
+    }
+
+    @keyframes flickerGlow {
+      0%, 100% { opacity: 0.7; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.08); }
+    }
+    .animate-flicker-glow {
+      animation: flickerGlow 2.4s ease-in-out infinite;
+    }
+
+    /* Smooth Accordion Grid-Row Expansion */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 0.35s ease, opacity 0.3s ease;
+    }
+    .accordion-item.open .accordion-content {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+    .accordion-item.open .accordion-plus {
+      transform: rotate(45deg);
+    }
+
+    /* Hide Horizontal Scrollbar */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="selection:bg-maroon selection:text-cream">
+
+  <!-- ==================== 1. PRE-LOADER (1.5s WITH INSTANT SKIP) ==================== -->
+  <div id="preloader" class="fixed inset-0 z-[100] bg-basalt flex flex-col items-center justify-center px-6 text-center transition-opacity duration-500">
+    <div class="animate-seal-intro">
+      <svg viewBox="0 0 300 300" class="w-48 h-48 sm:w-56 sm:h-56 drop-shadow-[0_0_32px_rgba(201,162,39,0.45)]" xmlns="http://www.w3.org/2000/svg" aria-label="Golden Rajmudra Seal">
+        <defs>
+          <linearGradient id="preGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#F3DC86" />
+            <stop offset="50%" stop-color="#C9A227" />
+            <stop offset="100%" stop-color="#8A6914" />
+          </linearGradient>
+        </defs>
+        <polygon points="92,12 208,12 288,92 288,208 208,288 92,288 12,208 12,92" fill="#2A060A" stroke="url(#preGold)" stroke-width="6" />
+        <polygon points="100,26 200,26 274,100 274,200 200,274 100,274 26,200 26,100" fill="none" stroke="#C9A227" stroke-width="2" stroke-dasharray="6 4" />
+        <path d="M141 52 A13 13 0 1 0 159 52 A9.5 9.5 0 1 1 141 52 Z" fill="#F3DC86" />
+        <g font-family="Noto Sans Devanagari, sans-serif">
+          <text x="150" y="98" text-anchor="middle" fill="#F3DC86" font-size="15.5" font-weight="700">प्रतिपच्चंद्रलेखेव</text>
+          <text x="150" y="130" text-anchor="middle" fill="#F3DC86" font-size="15.5" font-weight="700">वर्धिष्णुर्विश्ववंदिता ।</text>
+          <text x="150" y="166" text-anchor="middle" fill="#FAF3E8" font-size="15.5" font-weight="700">शाहसूनोः शिवस्यैषा</text>
+          <text x="150" y="198" text-anchor="middle" fill="#FAF3E8" font-size="15.5" font-weight="700">मुद्रा भद्राय राजते ॥</text>
+        </g>
+        <polygon points="150,224 164,238 150,252 136,238" fill="#C9A227" stroke="#F3DC86" stroke-width="1.5" />
+      </svg>
+    </div>
+    <p class="mt-5 font-devanagari text-lg text-goldLight tracking-wide">प्रतिपच्चंद्रलेखेव वर्धिष्णुर्विश्ववंदिता...</p>
+    <p class="mt-1 font-cinzel text-xs uppercase tracking-[0.25em] text-cream/70">Hindavi Swarajya Archive</p>
+    <button id="skip-preloader" class="mt-6 px-5 py-2 rounded-full border border-gold/60 text-xs font-cinzel tracking-widest uppercase text-goldLight hover:bg-gold hover:text-basalt transition">
+      Skip Intro &rarr;
+    </button>
+  </div>
+
+  <!-- ==================== 2. TOP ANNOUNCEMENT MARQUEE BAR (#3A090E) ==================== -->
+  <div class="bg-basalt text-goldLight text-xs py-2 overflow-hidden border-b border-gold/30">
+    <div class="animate-marquee font-cinzel tracking-wider items-center gap-8" id="marquee-track">
+      <span>Shivneri 1630</span><span class="text-gold">&bull;</span>
+      <span>Raireshwar Oath 1645</span><span class="text-gold">&bull;</span>
+      <span>Torna 1646</span><span class="text-gold">&bull;</span>
+      <span>Pratapgad 1659</span><span class="text-gold">&bull;</span>
+      <span>Pavan Khind 1660</span><span class="text-gold">&bull;</span>
+      <span>Agra Escape 1666</span><span class="text-gold">&bull;</span>
+      <span>Sinhagad 1670</span><span class="text-gold">&bull;</span>
+      <span>Rajyabhishek 1674</span><span class="text-gold">&bull;</span>
+      <span>Hindavi Swarajya</span><span class="text-gold">&bull;</span>
+      <!-- Duplicate for seamless loop -->
+      <span>Shivneri 1630</span><span class="text-gold">&bull;</span>
+      <span>Raireshwar Oath 1645</span><span class="text-gold">&bull;</span>
+      <span>Torna 1646</span><span class="text-gold">&bull;</span>
+      <span>Pratapgad 1659</span><span class="text-gold">&bull;</span>
+      <span>Pavan Khind 1660</span><span class="text-gold">&bull;</span>
+      <span>Agra Escape 1666</span><span class="text-gold">&bull;</span>
+      <span>Sinhagad 1670</span><span class="text-gold">&bull;</span>
+      <span>Rajyabhishek 1674</span><span class="text-gold">&bull;</span>
+      <span>Hindavi Swarajya</span><span class="text-gold">&bull;</span>
+    </div>
+  </div>
+
+  <!-- ==================== 3. STICKY NAVBAR (#FAF3E8) ==================== -->
+  <header class="sticky top-0 z-50 bg-cream/95 backdrop-blur-md border-b border-gold/35 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Brand -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <svg viewBox="0 0 64 64" class="w-10 h-10 shrink-0 group-hover:scale-105 transition-transform" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="20,4 44,4 60,20 60,44 44,60 20,60 4,44 4,20" fill="#5C1118" stroke="#C9A227" stroke-width="3" />
+          <polygon points="22,10 42,10 54,22 54,42 42,54 22,54 10,42 10,22" fill="none" stroke="#F3DC86" stroke-width="1.2" stroke-dasharray="3 2" />
+          <path d="M29 19 A6 6 0 1 0 36 19 A4.5 4.5 0 1 1 29 19 Z" fill="#F3DC86" />
+          <text x="32" y="39" text-anchor="middle" fill="#FAF3E8" font-family="Noto Sans Devanagari, sans-serif" font-size="11" font-weight="700">मुद्रा</text>
+        </svg>
+        <div>
+          <span class="font-cinzel font-bold text-sm sm:text-base text-maroon block leading-tight">CHHATRAPATI SHIVAJI MAHARAJ</span>
+          <span class="text-[10px] uppercase tracking-[0.2em] text-ink/70 block">Hindavi Swarajya &bull; 1630–1680</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-ink" aria-label="Primary Navigation">
+        <a href="#home" class="nav-gold-link py-1 hover:text-maroon transition-colors">Home</a>
+        <a href="#gatha" class="nav-gold-link py-1 hover:text-maroon transition-colors">Gatha</a>
+        <a href="#forts" class="nav-gold-link py-1 hover:text-maroon transition-colors">Forts</a>
+        <a href="#timeline" class="nav-gold-link py-1 hover:text-maroon transition-colors">Timeline</a>
+        <a href="#rajmudra" class="nav-gold-link py-1 hover:text-maroon transition-colors">Rajmudra</a>
+        <a href="#sources" class="nav-gold-link py-1 hover:text-maroon transition-colors">Sources</a>
+        <a href="#quiz" class="px-4 py-1.5 rounded-lg bg-maroon text-goldLight font-cinzel text-xs font-bold tracking-wider hover:bg-basalt transition">Quiz</a>
+      </nav>
+
+      <!-- Mobile Menu Toggle -->
+      <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg text-maroon hover:bg-maroon/10 transition">
+        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden bg-cream border-t border-gold/30 px-4 py-4 space-y-2 shadow-lg">
+      <a href="#home" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-maroon hover:text-cream transition">Home</a>
+      <a href="#gatha" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-maroon hover:text-cream transition">Swarajya Gatha</a>
+      <a href="#forts" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-maroon hover:text-cream transition">Sahyadri Forts</a>
+      <a href="#timeline" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-maroon hover:text-cream transition">Timeline (1630–1680)</a>
+      <a href="#rajmudra" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-maroon hover:text-cream transition">Rajmudra</a>
+      <a href="#sources" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium hover:bg-maroon hover:text-cream transition">Historical Sources</a>
+      <a href="#quiz" class="mobile-link block px-3 py-2.5 rounded-lg text-sm font-medium bg-maroon text-goldLight text-center font-cinzel font-bold">Swarajya Quiz</a>
+    </div>
+  </header>
+
+  <!-- ==================== 4. CINEMATIC HERO BANNER (#5C1118) ==================== -->
+  <section id="home" class="bg-maroon text-cream relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-20">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Editorial Panel -->
+        <div class="lg:col-span-6 space-y-6">
+          <div class="reveal inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-basalt border border-gold/50 text-goldLight font-devanagari text-sm font-semibold">
+            <span>&#10022;</span>
+            <span>हिंदवी स्वराज्य संस्थापक &bull; क्षत्रियकुलावतंस</span>
+          </div>
+
+          <h1 class="reveal font-cinzel text-3xl sm:text-5xl lg:text-[50px] font-extrabold leading-[1.12] tracking-tight text-cream" style="transition-delay: 120ms;">
+            Chhatrapati Shivaji Maharaj
+            <span class="text-goldLight block mt-2 text-2xl sm:text-3xl lg:text-4xl font-semibold">— Architect of Hindavi Swarajya</span>
+          </h1>
+
+          <p class="reveal text-sm sm:text-base text-cream/85 leading-relaxed max-w-xl" style="transition-delay: 220ms;">
+            Born at Shivneri Fort (19 Feb 1630 – 3 April 1680), Shivaji Maharaj carved an independent sovereign empire out of the Sahyadri mountains—pioneering <em>Ganimi Kava</em> mountain warfare, meritocratic <em>Ashtapradhan</em> governance, religious pluralism, and India’s first modern indigenous navy.
+          </p>
+
+          <div class="reveal flex flex-wrap items-center gap-4 pt-2" style="transition-delay: 320ms;">
+            <a href="#forts" class="group px-7 py-3.5 rounded-xl bg-cream text-maroon font-cinzel font-bold text-sm tracking-wide shadow-lg hover:shadow-[0_0_26px_rgba(243,220,134,0.5)] hover:-translate-y-0.5 transition-all inline-flex items-center gap-2">
+              <span>Explore Swarajya</span>
+              <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+            </a>
+            <a href="#gatha" class="px-7 py-3.5 rounded-xl border border-gold text-goldLight font-cinzel font-semibold text-sm tracking-wide hover:bg-gold/15 transition-all">
+              Read Complete Gatha
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Atmospheric Visual: Raigad Fort + Bhagwa Flag + Flickering Brass Samai Lamp -->
+        <div class="lg:col-span-6 reveal" style="transition-delay: 200ms;">
+          <div id="hero-parallax-box" class="relative w-full min-h-[340px] lg:min-h-[460px] flex items-center justify-center overflow-hidden rounded-2xl border border-gold/40 bg-gradient-to-b from-basalt via-maroon to-[#260508] shadow-2xl">
+            <!-- Flickering Samai Halo -->
+            <div class="absolute right-8 bottom-14 w-64 h-64 rounded-full pointer-events-none animate-flicker-glow"
+                 style="background: radial-gradient(circle, rgba(255,196,77,0.38) 0%, rgba(201,162,39,0.14) 45%, transparent 75%);"></div>
+
+            <svg id="hero-svg" viewBox="0 0 600 460" class="w-full h-full object-cover transition-transform duration-200 ease-out" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Raigad Fort silhouette with Bhagwa flag and glowing brass Samai lamp">
+              <defs>
+                <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#2A060A" />
+                  <stop offset="55%" stop-color="#5C1118" />
+                  <stop offset="100%" stop-color="#943A1C" />
+                </linearGradient>
+                <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#FCE39D" stop-opacity="0.95" />
+                  <stop offset="50%" stop-color="#C9A227" stop-opacity="0.45" />
+                  <stop offset="100%" stop-color="#C9A227" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="brassGrad" x1="0" y1="0" x2="1" y2="0">
+                  <stop offset="0%" stop-color="#8A6914" />
+                  <stop offset="40%" stop-color="#F3DC86" />
+                  <stop offset="70%" stop-color="#C9A227" />
+                  <stop offset="100%" stop-color="#6E510D" />
+                </linearGradient>
+              </defs>
+
+              <rect width="600" height="460" fill="url(#skyGrad)" />
+              <circle cx="245" cy="205" r="115" fill="url(#sunGlow)" />
+              <circle cx="245" cy="205" r="46" fill="#F6D87E" fill-opacity="0.88" />
+
+              <!-- Sahyadri Mountains -->
+              <path d="M0 310 L85 245 L175 280 L280 220 L390 275 L495 235 L600 285 L600 460 L0 460 Z" fill="#32090D" fill-opacity="0.7" />
+
+              <!-- Raigad Citadel -->
+              <path d="M15 460 L70 295 L125 260 L185 255 L215 230 L290 230 L315 258 L385 268 L445 325 L485 460 Z" fill="#1D0507" />
+              <rect x="195" y="208" width="108" height="24" fill="#2A080C" stroke="#C9A227" stroke-width="1" stroke-opacity="0.5" />
+              <path d="M235 208 L249 172 L263 208 Z" fill="#2A080C" stroke="#C9A227" stroke-width="1" stroke-opacity="0.6" />
+              <!-- Bhagwa Flag -->
+              <line x1="249" y1="172" x2="249" y2="135" stroke="#F3DC86" stroke-width="2" />
+              <path d="M249 137 L288 144 L276 152 L288 160 L249 157 Z" fill="#E65C19" />
+              <!-- Mahadarwaja Arch -->
+              <path d="M138 345 L138 298 Q162 278 186 298 L186 345 Z" fill="#110304" stroke="#C9A227" stroke-width="1.2" stroke-opacity="0.55" />
+
+              <!-- Traditional Brass Samai Lamp -->
+              <g transform="translate(455, 180)">
+                <ellipse cx="45" cy="245" rx="38" ry="10" fill="url(#brassGrad)" />
+                <path d="M18 242 Q45 218 72 242 Z" fill="url(#brassGrad)" />
+                <rect x="40" y="92" width="10" height="132" rx="4" fill="url(#brassGrad)" />
+                <ellipse cx="45" cy="145" rx="11" ry="6" fill="#F3DC86" />
+                <ellipse cx="45" cy="185" rx="13" ry="6" fill="#C9A227" />
+                <path d="M12 86 Q45 106 78 86 L68 78 L22 78 Z" fill="url(#brassGrad)" />
+                <circle cx="45" cy="58" r="9" fill="url(#brassGrad)" />
+                <path d="M45 49 L41 38 L49 38 Z" fill="#F3DC86" />
+                <!-- Flickering Flames -->
+                <g class="animate-flicker-flame" style="transform-origin: 20px 78px;">
+                  <path d="M20 78 Q12 62 20 46 Q28 62 20 78 Z" fill="#FF9E1B" />
+                  <path d="M20 76 Q16 65 20 55 Q24 65 20 76 Z" fill="#FFF4C2" />
+                </g>
+                <g class="animate-flicker-flame" style="transform-origin: 70px 78px; animation-delay: 0.3s;">
+                  <path d="M70 78 Q62 62 70 46 Q78 62 70 78 Z" fill="#FF9E1B" />
+                  <path d="M70 76 Q66 65 70 55 Q74 65 70 76 Z" fill="#FFF4C2" />
+                </g>
+              </g>
+
+              <rect x="14" y="14" width="572" height="432" rx="12" fill="none" stroke="#C9A227" stroke-width="1" stroke-opacity="0.35" />
+            </svg>
+
+            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between px-4 py-2 rounded-xl bg-basalt/80 backdrop-blur-md border border-gold/35 text-xs text-cream">
+              <span class="font-cinzel tracking-wider text-goldLight">RAIGAD CITADEL &bull; 1674</span>
+              <span class="text-cream/80">Capital of Hindavi Swarajya</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. 3-PILLAR ANIMATED COUNTER STRIP ==================== -->
+  <section class="bg-cream border-b border-gold/30 py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="reveal bg-white rounded-2xl p-6 border border-gold/40 shadow-sm hover:shadow-md transition flex items-start gap-4">
+        <div class="w-12 h-12 rounded-xl bg-maroon text-goldLight flex items-center justify-center shrink-0 font-cinzel font-bold text-lg">&#9968;</div>
+        <div>
+          <div class="font-cinzel text-3xl font-extrabold text-maroon"><span class="counter" data-target="300" data-suffix="+">0</span></div>
+          <h3 class="font-cinzel font-bold text-base text-ink mt-0.5">Hill &amp; Sea Forts</h3>
+          <p class="text-xs sm:text-sm text-ink/75 mt-1">Interconnected Sahyadri &amp; Konkan defensive strongholds of Swarajya.</p>
+        </div>
+      </div>
+
+      <div class="reveal bg-white rounded-2xl p-6 border border-gold/40 shadow-sm hover:shadow-md transition flex items-start gap-4" style="transition-delay: 100ms;">
+        <div class="w-12 h-12 rounded-xl bg-maroon text-goldLight flex items-center justify-center shrink-0 font-cinzel font-bold text-lg">&#9813;</div>
+        <div>
+          <div class="font-cinzel text-3xl font-extrabold text-maroon"><span class="counter" data-target="8" data-suffix="">0</span></div>
+          <h3 class="font-cinzel font-bold text-base text-ink mt-0.5">Ashtapradhan Ministers</h3>
+          <p class="text-xs sm:text-sm text-ink/75 mt-1">Meritocratic sovereign cabinet governing finance, justice, defense &amp; diplomacy.</p>
+        </div>
+      </div>
+
+      <div class="reveal bg-white rounded-2xl p-6 border border-gold/40 shadow-sm hover:shadow-md transition flex items-start gap-4" style="transition-delay: 200ms;">
+        <div class="w-12 h-12 rounded-xl bg-maroon text-goldLight flex items-center justify-center shrink-0 font-cinzel font-bold text-lg">&#9875;</div>
+        <div>
+          <div class="font-cinzel text-3xl font-extrabold text-maroon"><span class="counter" data-target="60" data-suffix="+">0</span></div>
+          <h3 class="font-cinzel font-bold text-base text-ink mt-0.5">Maratha Navy Warships</h3>
+          <p class="text-xs sm:text-sm text-ink/75 mt-1">Indigenous Konkan fleet honoring the Father of the Indian Navy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. 4-CARD INTERACTIVE CHAPTERS GRID ==================== -->
+  <section class="py-14 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-maroon">Curated Chapters</span>
+          <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-ink mt-1">Pillars of the Maratha Empire</h2>
+        </div>
+        <p class="text-sm text-ink/70 max-w-md">Click any chapter card to jump directly into the corresponding historical archive.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Card 1 -->
+        <button onclick="jumpToSection('forts')" class="reveal group text-left rounded-2xl overflow-hidden bg-white border border-gold/35 hover:border-gold shadow-sm hover:shadow-xl transition-all duration-300">
+          <div class="h-40 overflow-hidden relative bg-sahyadri">
+            <svg viewBox="0 0 320 180" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <rect width="320" height="180" fill="#1E4620" />
+              <path d="M0 180 L70 90 L160 120 L250 72 L320 125 L320 180 Z" fill="#143316" />
+              <rect x="115" y="70" width="90" height="24" fill="#0D220E" stroke="#C9A227" stroke-width="1.2" />
+              <line x1="160" y1="70" x2="160" y2="42" stroke="#F3DC86" stroke-width="2" />
+              <path d="M160 44 L186 50 L178 55 L186 60 L160 58 Z" fill="#E65C19" />
+            </svg>
+          </div>
+          <div class="p-5 flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-cinzel font-bold text-base text-maroon">Forts of Swarajya</h3>
+              <p class="text-xs text-ink/70 mt-0.5">9 Sahyadri &amp; Sea Strongholds</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-cream border border-gold/50 flex items-center justify-center text-maroon group-hover:bg-maroon group-hover:text-cream transition-colors shrink-0">
+              <span class="group-hover:translate-x-0.5 transition-transform">&rarr;</span>
+            </span>
+          </div>
+        </button>
+
+        <!-- Card 2 -->
+        <button onclick="jumpToSection('gatha', 'battles')" class="reveal group text-left rounded-2xl overflow-hidden bg-white border border-gold/35 hover:border-gold shadow-sm hover:shadow-xl transition-all duration-300" style="transition-delay: 80ms;">
+          <div class="h-40 overflow-hidden relative bg-maroon">
+            <svg viewBox="0 0 320 180" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <rect width="320" height="180" fill="#5C1118" />
+              <circle cx="160" cy="90" r="52" fill="#3A090E" stroke="#C9A227" stroke-width="2" />
+              <path d="M125 125 L195 55 M195 125 L125 55" stroke="#F3DC86" stroke-width="5" stroke-linecap="round" />
+              <circle cx="160" cy="90" r="10" fill="#C9A227" />
+            </svg>
+          </div>
+          <div class="p-5 flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-cinzel font-bold text-base text-maroon">Battles &amp; Strategy</h3>
+              <p class="text-xs text-ink/70 mt-0.5">12 Decisive Campaigns</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-cream border border-gold/50 flex items-center justify-center text-maroon group-hover:bg-maroon group-hover:text-cream transition-colors shrink-0">
+              <span class="group-hover:translate-x-0.5 transition-transform">&rarr;</span>
+            </span>
+          </div>
+        </button>
+
+        <!-- Card 3 -->
+        <button onclick="jumpToSection('gatha', 'weaponry')" class="reveal group text-left rounded-2xl overflow-hidden bg-white border border-gold/35 hover:border-gold shadow-sm hover:shadow-xl transition-all duration-300" style="transition-delay: 160ms;">
+          <div class="h-40 overflow-hidden relative bg-[#2A1614]">
+            <svg viewBox="0 0 320 180" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <rect width="320" height="180" fill="#2A1614" />
+              <path d="M55 128 Q155 112 255 58 Q230 92 145 122 Z" fill="#F3DC86" stroke="#C9A227" stroke-width="1.5" />
+              <circle cx="62" cy="128" r="14" fill="none" stroke="#C9A227" stroke-width="3" />
+              <line x1="50" y1="138" x2="74" y2="118" stroke="#C9A227" stroke-width="4" />
+            </svg>
+          </div>
+          <div class="p-5 flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-cinzel font-bold text-base text-maroon">Royal Weaponry</h3>
+              <p class="text-xs text-ink/70 mt-0.5">Ganimi Kava &amp; Her Khate</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-cream border border-gold/50 flex items-center justify-center text-maroon group-hover:bg-maroon group-hover:text-cream transition-colors shrink-0">
+              <span class="group-hover:translate-x-0.5 transition-transform">&rarr;</span>
+            </span>
+          </div>
+        </button>
+
+        <!-- Card 4 -->
+        <button onclick="jumpToSection('gatha', 'navy')" class="reveal group text-left rounded-2xl overflow-hidden bg-white border border-gold/35 hover:border-gold shadow-sm hover:shadow-xl transition-all duration-300" style="transition-delay: 240ms;">
+          <div class="h-40 overflow-hidden relative bg-[#132A38]">
+            <svg viewBox="0 0 320 180" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+              <rect width="320" height="180" fill="#132A38" />
+              <path d="M160 35 L160 112 L100 108 Q128 70 160 35 Z" fill="#FAF3E8" stroke="#C9A227" stroke-width="1.2" />
+              <path d="M166 48 L166 112 L218 108 Q192 75 166 48 Z" fill="#F3DC86" stroke="#C9A227" stroke-width="1.2" />
+              <path d="M75 114 L245 114 L228 138 L92 138 Z" fill="#5C1118" stroke="#C9A227" stroke-width="1.5" />
+              <path d="M20 152 Q60 142 100 152 T180 152 T260 152 T310 152" stroke="#C9A227" stroke-width="1.5" fill="none" />
+            </svg>
+          </div>
+          <div class="p-5 flex items-center justify-between gap-2">
+            <div>
+              <h3 class="font-cinzel font-bold text-base text-maroon">Maratha Navy</h3>
+              <p class="text-xs text-ink/70 mt-0.5">Armar Fleet &amp; Sea Forts</p>
+            </div>
+            <span class="w-8 h-8 rounded-full bg-cream border border-gold/50 flex items-center justify-center text-maroon group-hover:bg-maroon group-hover:text-cream transition-colors shrink-0">
+              <span class="group-hover:translate-x-0.5 transition-transform">&rarr;</span>
+            </span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. DEEP ENCYCLOPEDIC SWARAJYA GATHA (5 TABS) ==================== -->
+  <section id="gatha" class="py-16 sm:py-20 bg-cream border-t border-gold/30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal text-center max-w-3xl mx-auto mb-10">
+        <span class="text-xs font-bold uppercase tracking-[0.22em] text-maroon">Encyclopedic Historical Archive</span>
+        <h2 class="font-cinzel text-3xl sm:text-4xl font-bold text-ink mt-2">Swarajya Gatha — Complete Chronicle</h2>
+        <div class="mt-4 flex items-center justify-center gap-3">
+          <span class="h-px w-16 bg-gold"></span>
+          <span class="text-gold text-sm">&#9830;</span>
+          <span class="h-px w-16 bg-gold"></span>
+        </div>
+      </div>
+
+      <!-- 5-Tab Bar -->
+      <div class="flex flex-wrap justify-center gap-2.5 mb-10" id="gatha-tab-bar" role="tablist">
+        <button class="gatha-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-maroon text-goldLight border border-gold shadow-md" data-tab="early">1. Early Life &amp; Mentors</button>
+        <button class="gatha-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-white text-ink border border-gold/35 hover:border-maroon" data-tab="battles">2. Battles &amp; Treaties (12)</button>
+        <button class="gatha-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-white text-ink border border-gold/35 hover:border-maroon" data-tab="governance">3. Ashtapradhan &amp; Governance</button>
+        <button class="gatha-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-white text-ink border border-gold/35 hover:border-maroon" data-tab="weaponry">4. Weaponry &amp; Espionage</button>
+        <button class="gatha-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-white text-ink border border-gold/35 hover:border-maroon" data-tab="navy">5. Maratha Navy (Armar)</button>
+      </div>
+
+      <!-- Tab Panels Container -->
+      <div id="gatha-content">
+        <!-- TAB A: Early Life & Mentors -->
+        <div id="gatha-panel-early" class="gatha-panel grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <div class="lg:col-span-5 bg-maroon text-cream rounded-2xl p-6 sm:p-8 border border-gold/50 shadow-lg">
+            <h3 class="font-cinzel text-xl font-bold text-goldLight pb-4 border-b border-gold/30">Biographical Dossier</h3>
+            <dl class="mt-5 space-y-3 text-sm">
+              <div class="flex justify-between gap-2 border-b border-white/10 pb-2"><dt class="text-goldLight font-semibold">Birth Date</dt><dd class="text-right">19 February 1630</dd></div>
+              <div class="flex justify-between gap-2 border-b border-white/10 pb-2"><dt class="text-goldLight font-semibold">Birthplace</dt><dd class="text-right">Shivneri Fort, Junnar</dd></div>
+              <div class="flex justify-between gap-2 border-b border-white/10 pb-2"><dt class="text-goldLight font-semibold">Father</dt><dd class="text-right">Shahaji Raje Bhosale</dd></div>
+              <div class="flex justify-between gap-2 border-b border-white/10 pb-2"><dt class="text-goldLight font-semibold">Mother</dt><dd class="text-right">Rajmata Jijabai</dd></div>
+              <div class="flex justify-between gap-2 border-b border-white/10 pb-2"><dt class="text-goldLight font-semibold">Mentor</dt><dd class="text-right">Dadoji Konddev</dd></div>
+              <div class="flex justify-between gap-2 border-b border-white/10 pb-2"><dt class="text-goldLight font-semibold">Swarajya Oath</dt><dd class="text-right">1645, Raireshwar Temple</dd></div>
+              <div class="flex justify-between gap-2"><dt class="text-goldLight font-semibold">Maval Comrades</dt><dd class="text-right">Yesaji Kank, Baji Pasalkar, Tanaji Malusare</dd></div>
+            </dl>
+          </div>
+          <div class="lg:col-span-7 space-y-5">
+            <div class="bg-white rounded-2xl p-6 border border-gold/35">
+              <h4 class="font-cinzel text-lg font-bold text-maroon">Rajmata Jijabai &amp; Upbringing in Pune</h4>
+              <p class="mt-2 text-sm text-ink/85 leading-relaxed">Raised at Lal Mahal in Pune by <strong>Rajmata Jijabai</strong>, young Shivaji absorbed the epics of the Ramayana and Mahabharata, developing deep compassion for peasants and an unyielding sense of dharma. Under <strong>Dadoji Konddev</strong>, he mastered revenue administration, judicial fairness, and martial arts.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-gold/35">
+              <h4 class="font-cinzel text-lg font-bold text-maroon">Raireshwar Swarajya Oath (1645) &amp; Maval Brotherhood</h4>
+              <p class="mt-2 text-sm text-ink/85 leading-relaxed">At age 15, Shivaji gathered his loyal Maval companions—including <strong>Yesaji Kank, Baji Pasalkar,</strong> and <strong>Tanaji Malusare</strong>—at the Raireshwar Temple to pledge their lives to establishing <em>Hindavi Swarajya</em> (self-rule).</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-gold/35">
+              <h4 class="font-cinzel text-lg font-bold text-maroon">Shahaji Raje Bhosale’s Legacy</h4>
+              <p class="mt-2 text-sm text-ink/85 leading-relaxed">Veteran Deccan statesman <strong>Shahaji Raje Bhosale</strong> entrusted the Pune Jagir, royal seal (<em>Rajmudra</em>), and experienced ministers to young Shivaji, laying the institutional groundwork for Swarajya.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB B: Battles & Treaties (12 Expandable Dossiers rendered by JS) -->
+        <div id="gatha-panel-battles" class="gatha-panel hidden space-y-3"></div>
+
+        <!-- TAB C: Ashtapradhan Mandal & Governance -->
+        <div id="gatha-panel-governance" class="gatha-panel hidden space-y-8">
+          <div id="ashta-cards-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-maroon text-cream rounded-2xl p-6 border border-gold/45">
+              <h4 class="font-cinzel font-bold text-lg text-goldLight">Ryotwari Tax Reforms &amp; Abolition of Jagirdari</h4>
+              <p class="mt-2 text-xs sm:text-sm text-cream/85 leading-relaxed">Replaced hereditary feudal middlemen (<em>Jagirdars</em>) with salaried state officers. Standardized land surveys ensured fair peasant taxation, with interest-free <em>Tagai</em> loans during droughts.</p>
+            </div>
+            <div class="bg-maroon text-cream rounded-2xl p-6 border border-gold/45">
+              <h4 class="font-cinzel font-bold text-lg text-goldLight">Secular Ethics &amp; Inclusive Meritocracy</h4>
+              <p class="mt-2 text-xs sm:text-sm text-cream/85 leading-relaxed">Respected all faiths equally, patronized saints and shrines, and appointed capable Muslim commanders—including <strong>Daulat Khan, Ibrahim Khan, Siddi Hilal,</strong> and <strong>Madari Mehtar</strong>.</p>
+            </div>
+            <div class="bg-maroon text-cream rounded-2xl p-6 border border-gold/45">
+              <h4 class="font-cinzel font-bold text-lg text-goldLight">Strict Military Code of Conduct</h4>
+              <p class="mt-2 text-xs sm:text-sm text-cream/85 leading-relaxed">Enforced zero tolerance for harming civilians, women, children, standing crops, temples, mosques, or churches during military campaigns.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB D: Weaponry, Ganimi Kava & Espionage -->
+        <div id="gatha-panel-weaponry" class="gatha-panel hidden grid grid-cols-1 lg:grid-cols-3 gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-gold/40">
+            <h3 class="font-cinzel text-lg font-bold text-maroon mb-3">Ganimi Kava (Guerrilla Warfare)</h3>
+            <p class="text-sm text-ink/85 leading-relaxed">Asymmetric mountain warfare utilizing Sahyadri passes, hyper-mobile light cavalry (<em>Bargirs</em> &amp; <em>Shiledars</em>), cutting imperial supply lines, and surgical night strikes to defeat vastly larger armies.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gold/40">
+            <h3 class="font-cinzel text-lg font-bold text-maroon mb-3">Her Khate — Bahirji Naik’s Espionage</h3>
+            <p class="text-sm text-ink/85 leading-relaxed">Master-of-disguise intelligence chief <strong>Bahirji Naik</strong> ran an elite spy network that mapped Surat’s defenses, tracked Mughal movements, and engineered routes for the Agra escape.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gold/40">
+            <h3 class="font-cinzel text-lg font-bold text-maroon mb-3">The Maratha Arsenal</h3>
+            <ul class="text-sm text-ink/85 space-y-1.5 list-disc pl-4">
+              <li><strong>Bhavani Talwar:</strong> Celebrated European-steel blade with Maratha basket hilt.</li>
+              <li><strong>Wagh Nakh:</strong> Concealed iron tiger claws used for close-quarters defense.</li>
+              <li><strong>Dandpatta:</strong> Iconic gauntlet sword mastered by Maratha cavalry.</li>
+              <li><strong>Vita &amp; Bichwa:</strong> Corded throwing lance and curved scorpion dagger.</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- TAB E: Maratha Navy (Armar) -->
+        <div id="gatha-panel-navy" class="gatha-panel hidden bg-[#132A38] text-cream rounded-3xl p-6 sm:p-10 border border-gold/45 shadow-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+            <div class="lg:col-span-7 space-y-4">
+              <p class="font-devanagari text-sm sm:text-base text-goldLight">"जलमेव यस्य, बलमेव तस्य" — He who commands the sea is all-powerful.</p>
+              <h3 class="font-cinzel text-2xl sm:text-3xl font-bold text-white">Maratha Navy (Armar) — Father of the Indian Navy</h3>
+              <p class="text-sm text-cream/85 leading-relaxed">Recognizing that the Siddis of Janjira, Portuguese, and British dominated India through sea lanes, Shivaji Maharaj built indigenous shipyards at <strong>Kalyan, Bhiwandi, Pen, and Vijaydurg</strong>.</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div class="bg-white/5 rounded-xl p-4 border border-gold/30">
+                  <h4 class="font-cinzel text-sm font-bold text-goldLight">Warship Classes</h4>
+                  <p class="text-xs text-cream/80 mt-1"><strong>Gurab</strong> (heavy gunship), <strong>Galbat</strong> (fast oar-and-sail interceptor), <strong>Pal</strong> (frigate), and <strong>Machwa</strong> (coastal patrol craft).</p>
+                </div>
+                <div class="bg-white/5 rounded-xl p-4 border border-gold/30">
+                  <h4 class="font-cinzel text-sm font-bold text-goldLight">Admirals &amp; Coastal Forts</h4>
+                  <p class="text-xs text-cream/80 mt-1">Commanded by <strong>Maynak Bhandari</strong> and <strong>Daulat Khan</strong>, anchored by Sindhudurg, Vijaydurg, Suvarnadurg, and Khanderi.</p>
+                </div>
+              </div>
+            </div>
+            <div class="lg:col-span-5">
+              <svg viewBox="0 0 360 220" class="w-full rounded-2xl border border-gold/40 bg-[#0F222E]" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="290" cy="48" r="24" fill="#F3DC86" fill-opacity="0.85" />
+                <path d="M180 42 L180 132 L108 126 Q142 82 180 42 Z" fill="#FAF3E8" stroke="#C9A227" stroke-width="1.2" />
+                <path d="M188 58 L188 132 L248 126 Q220 88 188 58 Z" fill="#F3DC86" stroke="#C9A227" stroke-width="1.2" />
+                <path d="M80 134 L276 134 L256 164 L100 164 Z" fill="#5C1118" stroke="#C9A227" stroke-width="1.5" />
+                <path d="M10 180 Q55 168 100 180 T190 180 T280 180 T350 180" stroke="#C9A227" stroke-width="1.8" fill="none" />
+                <text x="18" y="206" fill="#F3DC86" font-family="Cinzel, serif" font-size="11" letter-spacing="1.5">MARATHA ARMAR &bull; GURAB WARSHIP</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. INTERACTIVE SAHYADRI FORT EXPLORER (#F5F2EB & #1E4620) ==================== -->
+  <section id="forts" class="py-16 sm:py-24 bg-parchment border-t border-sahyadri/20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="reveal text-center max-w-3xl mx-auto mb-10">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sahyadri/10 text-sahyadri text-xs font-bold uppercase tracking-widest">
+          Western Ghats &amp; Konkan Coast
+        </span>
+        <h2 class="font-cinzel text-3xl sm:text-4xl font-bold text-sahyadriDark mt-3">Explore the Sahyadri Forts</h2>
+        <p class="mt-2 text-sm sm:text-base text-ink/75">Search or filter below, then click any Sahyadri Forest Green bar to inspect elevation, architecture, and battle history.</p>
+      </div>
+
+      <!-- Live Search & Terrain Filter Pills -->
+      <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4 mb-8">
+        <div class="relative flex-1 max-w-md">
+          <input id="fort-search" type="text" placeholder="Search forts by name, district, or feature..."
+                 class="w-full pl-4 pr-4 py-2.5 rounded-xl bg-white border border-sahyadri/30 text-sm text-ink focus:outline-none focus:border-sahyadri" />
+        </div>
+        <div class="flex flex-wrap gap-2" id="fort-filter-bar">
+          <button class="fort-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition bg-sahyadri text-parchment shadow-sm" data-filter="All">All (9)</button>
+          <button class="fort-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition bg-white text-sahyadriDark border border-sahyadri/25 hover:border-sahyadri" data-filter="Hill Forts">Hill Forts</button>
+          <button class="fort-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition bg-white text-sahyadriDark border border-sahyadri/25 hover:border-sahyadri" data-filter="Sea Forts">Sea Forts</button>
+          <button class="fort-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition bg-white text-sahyadriDark border border-sahyadri/25 hover:border-sahyadri" data-filter="Capital & Birthplace">Capital &amp; Birthplace</button>
+        </div>
+      </div>
+
+      <!-- Stacked Forest Green Accordion Bars -->
+      <div id="fort-accordion-container" class="space-y-3.5"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 9. HORIZONTAL SCROLL-LINKED TIMELINE (1630–1680) ==================== -->
+  <section id="timeline" class="py-16 sm:py-24 bg-basalt text-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-[0.22em] text-goldLight">Chronological Journey</span>
+          <h2 class="font-cinzel text-3xl sm:text-4xl font-bold text-cream mt-1">Timeline of Swarajya (1630–1680)</h2>
+        </div>
+        <div class="flex items-center gap-2">
+          <button id="tl-left" aria-label="Scroll timeline left" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-gold hover:text-basalt transition font-bold">&larr;</button>
+          <button id="tl-right" aria-label="Scroll timeline right" class="px-3.5 py-2 rounded-lg bg-white/10 hover:bg-gold hover:text-basalt transition font-bold">&rarr;</button>
+        </div>
+      </div>
+
+      <!-- Dynamic Glowing Antique Gold Progress Bar -->
+      <div class="w-full h-1.5 bg-white/15 rounded-full overflow-hidden mb-8">
+        <div id="timeline-progress" class="h-full bg-gradient-to-r from-gold to-goldLight shadow-[0_0_12px_#C9A227] transition-all duration-150" style="width: 12%;"></div>
+      </div>
+
+      <!-- Horizontal Scroll Track -->
+      <div id="timeline-track" class="flex gap-5 overflow-x-auto pb-4 no-scrollbar snap-x snap-mandatory"></div>
+    </div>
+  </section>
+
+  <!-- ==================== 10. RAJMUDRA INSPECTOR, SOURCES & 6-QUESTION QUIZ ==================== -->
+  <section class="py-16 sm:py-24 bg-cream">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20">
+
+      <!-- Octagonal Rajmudra Inspector -->
+      <div id="rajmudra" class="bg-maroon text-cream rounded-3xl p-6 sm:p-10 border-2 border-gold/50 shadow-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-5 flex justify-center">
+            <svg viewBox="0 0 300 300" class="w-60 h-60 sm:w-64 sm:h-64 drop-shadow-[0_0_24px_rgba(201,162,39,0.4)]" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Octagonal Golden Rajmudra">
+              <polygon points="92,12 208,12 288,92 288,208 208,288 92,288 12,208 12,92" fill="#3A090E" stroke="#C9A227" stroke-width="6" />
+              <polygon points="100,26 200,26 274,100 274,200 200,274 100,274 26,200 26,100" fill="none" stroke="#F3DC86" stroke-width="2" stroke-dasharray="6 4" />
+              <path d="M141 52 A13 13 0 1 0 159 52 A9.5 9.5 0 1 1 141 52 Z" fill="#F3DC86" />
+              <g font-family="Noto Sans Devanagari, sans-serif">
+                <text x="150" y="98" text-anchor="middle" fill="#F3DC86" font-size="15.5" font-weight="700">प्रतिपच्चंद्रलेखेव</text>
+                <text x="150" y="130" text-anchor="middle" fill="#F3DC86" font-size="15.5" font-weight="700">वर्धिष्णुर्विश्ववंदिता ।</text>
+                <text x="150" y="166" text-anchor="middle" fill="#FAF3E8" font-size="15.5" font-weight="700">शाहसुनोः शिवस्यैषा</text>
+                <text x="150" y="198" text-anchor="middle" fill="#FAF3E8" font-size="15.5" font-weight="700">मुद्रा भद्राय राजते ॥</text>
+              </g>
+              <polygon points="150,224 164,238 150,252 136,238" fill="#C9A227" stroke="#F3DC86" stroke-width="1.5" />
+            </svg>
+          </div>
+          <div class="lg:col-span-7 space-y-5">
+            <span class="text-xs font-bold uppercase tracking-[0.22em] text-goldLight">The Sovereign Seal of Swarajya</span>
+            <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-white">Royal Seal (Rajmudra) Inspector</h2>
+            <blockquote class="font-devanagari text-xl sm:text-2xl text-goldLight border-l-4 border-gold pl-4 leading-relaxed">
+              प्रतिपच्चंद्रलेखेव वर्धिष्णुर्विश्ववंदिता ।<br />
+              शाहसुनोः शिवस्यैषा मुद्रा भद्राय राजते ॥
+            </blockquote>
+            <div class="flex flex-wrap gap-2" id="rajmudra-tabs">
+              <button class="raj-btn px-4 py-2 rounded-lg text-xs font-semibold transition bg-gold text-basalt" data-lang="en">English Translation</button>
+              <button class="raj-btn px-4 py-2 rounded-lg text-xs font-semibold transition bg-white/10 text-cream hover:bg-white/20" data-lang="mr">मराठी अर्थ (Marathi)</button>
+              <button class="raj-btn px-4 py-2 rounded-lg text-xs font-semibold transition bg-white/10 text-cream hover:bg-white/20" data-lang="sa">Sanskrit Transliteration</button>
+            </div>
+            <p id="rajmudra-text" class="text-sm sm:text-base text-cream/90 bg-basalt/70 p-4 rounded-xl border border-gold/25 leading-relaxed">
+              "Ever-growing like the crescent moon of the first night, revered by the world, this seal of Shivaji, son of Shahaji, shines forth for the welfare of all."
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Primary Historical Sources & Archives -->
+      <div id="sources">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-maroon">Verified Historiography</span>
+          <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-ink mt-1">Primary Historical Sources &amp; Archives</h2>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <div class="bg-white rounded-2xl p-6 border border-gold/35 shadow-sm hover:border-maroon transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-maroon">Pune Archive</span>
+            <h3 class="font-cinzel font-bold text-base text-ink mt-1">Bharat Itihas Sanshodhak Mandal (BISM)</h3>
+            <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">Preserves thousands of original 17th-century Modi-script letters (<em>Patre</em>), royal decrees, treaties, and revenue records from the Shivaji era.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gold/35 shadow-sm hover:border-maroon transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-maroon">Official Records</span>
+            <h3 class="font-cinzel font-bold text-base text-ink mt-1">Maharashtra State Gazetteers</h3>
+            <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">Authoritative district-level archaeological, geographical, and historical documentation of Maratha forts, battles, and administration.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gold/35 shadow-sm hover:border-maroon transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-maroon">Krishnaji Anant Sabhasad (1694)</span>
+            <h3 class="font-cinzel font-bold text-base text-ink mt-1">Sabhasad Bakhar</h3>
+            <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">The earliest and most respected Marathi chronicle of Chhatrapati Shivaji Maharaj’s life, composed 14 years after his passing.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gold/35 shadow-sm hover:border-maroon transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-maroon">Ramchandra Pant Amatya (1715)</span>
+            <h3 class="font-cinzel font-bold text-base text-ink mt-1">Adnyapatra</h3>
+            <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">Classic treatise on Maratha statecraft, fort architecture, naval strategy, and royal ethics codified by Shivaji Maharaj’s own Amatya.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gold/35 shadow-sm hover:border-maroon transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-maroon">Jedhe Deshmukh Family</span>
+            <h3 class="font-cinzel font-bold text-base text-ink mt-1">Jedhe Shakavali</h3>
+            <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">Crucial contemporary chronological diary recording exact dates of 17th-century Maratha military campaigns and political milestones.</p>
+          </div>
+          <div class="bg-white rounded-2xl p-6 border border-gold/35 shadow-sm hover:border-maroon transition">
+            <span class="text-xs font-bold uppercase tracking-wider text-maroon">Mumbai Museum</span>
+            <h3 class="font-cinzel font-bold text-base text-ink mt-1">CSMVS Museum Mumbai</h3>
+            <p class="mt-2 text-xs sm:text-sm text-ink/80 leading-relaxed">Chhatrapati Shivaji Maharaj Vastu Sangrahalaya curates authentic Maratha armor, weaponry, paintings, and coinage.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive 6-Question Swarajya Quiz -->
+      <div id="quiz" class="max-w-3xl mx-auto">
+        <div class="text-center mb-8">
+          <span class="text-xs font-bold uppercase tracking-[0.2em] text-maroon">Interactive Assessment</span>
+          <h2 class="font-cinzel text-2xl sm:text-3xl font-bold text-ink mt-1">Swarajya Knowledge Quiz</h2>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border border-gold/45 shadow-lg">
+          <div id="quiz-active">
+            <div class="flex items-center justify-between text-xs font-semibold text-ink/70 pb-4 border-b border-gold/25">
+              <span id="quiz-counter">Question 1 of 6</span>
+              <span id="quiz-score-badge" class="px-3 py-1 rounded-full bg-cream text-maroon border border-gold/40">Score: 0 / 6</span>
+            </div>
+            <h3 id="quiz-question" class="mt-5 font-cinzel font-bold text-lg text-ink"></h3>
+            <div id="quiz-options" class="mt-5 space-y-3"></div>
+            <div id="quiz-explanation" class="hidden mt-5 p-4 rounded-xl bg-cream border border-gold/40 text-xs sm:text-sm text-ink"></div>
+            <div class="mt-6 flex justify-end">
+              <button id="quiz-next-btn" class="hidden px-6 py-2.5 rounded-xl bg-maroon text-goldLight font-cinzel font-bold text-xs sm:text-sm hover:bg-basalt transition">Next Question &rarr;</button>
+            </div>
+          </div>
+
+          <div id="quiz-result" class="hidden text-center py-6 space-y-4">
+            <div class="text-4xl text-gold">&#9733;</div>
+            <h3 id="quiz-final-score" class="font-cinzel text-2xl font-bold text-maroon">Score: 6 / 6</h3>
+            <p id="quiz-final-msg" class="text-sm text-ink/80 max-w-md mx-auto"></p>
+            <button id="quiz-retry-btn" class="px-6 py-2.5 rounded-xl bg-maroon text-goldLight font-cinzel font-bold text-sm hover:bg-basalt transition">Retake Quiz</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==================== 11. ROYAL MAROON FOOTER (#3A090E) ==================== -->
+  <footer class="bg-basalt text-cream border-t border-gold/40 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
+      <p class="font-devanagari text-base sm:text-lg text-goldLight">
+        प्रतिपच्चंद्रलेखेव वर्धिष्णुर्विश्ववंदिता शाहसुनोः शिवस्यैषा मुद्रा भद्राय राजते।
+      </p>
+      <p class="text-xs sm:text-sm text-cream/75 max-w-2xl mx-auto leading-relaxed">
+        "Ever-growing like the crescent moon of the first night, revered by the world, this seal of Shivaji, son of Shahaji, shines forth for the welfare of all."
+      </p>
+      <div class="flex flex-wrap justify-center gap-6 text-xs font-cinzel tracking-wider text-goldLight/85 pt-2">
+        <a href="#home" class="hover:text-white">Home</a>
+        <a href="#gatha" class="hover:text-white">Swarajya Gatha</a>
+        <a href="#forts" class="hover:text-white">Sahyadri Forts</a>
+        <a href="#timeline" class="hover:text-white">Timeline</a>
+        <a href="#rajmudra" class="hover:text-white">Rajmudra</a>
+        <a href="#sources" class="hover:text-white">Sources</a>
+        <a href="#quiz" class="hover:text-white">Quiz</a>
+      </div>
+      <div class="pt-6 border-t border-white/10 text-xs text-cream/55">
+        Chhatrapati Shivaji Maharaj (1630–1680) &bull; Standalone Animated Historical Tribute &amp; Digital Archive
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== VANILLA JAVASCRIPT ==================== -->
+  <script>
+    /* 1. PRE-LOADER (1.5s AUTO-DISMISS + INSTANT SKIP) */
+    const preloader = document.getElementById('preloader');
+    function hidePreloader() {
+      if (!preloader) return;
+      preloader.style.opacity = '0';
+      preloader.style.pointerEvents = 'none';
+      setTimeout(() => preloader.remove(), 500);
+    }
+    setTimeout(hidePreloader, 1500);
+    document.getElementById('skip-preloader').addEventListener('click', hidePreloader);
+
+    /* 2. MOBILE MENU TOGGLE */
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    mobileBtn.addEventListener('click', () => {
+      mobileDrawer.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileDrawer.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    /* 3. HERO MOUSE PARALLAX */
+    const heroBox = document.getElementById('hero-parallax-box');
+    const heroSvg = document.getElementById('hero-svg');
+    heroBox.addEventListener('mousemove', (e) => {
+      const rect = heroBox.getBoundingClientRect();
+      const x = ((e.clientX - rect.left) / rect.width - 0.5) * 14;
+      const y = ((e.clientY - rect.top) / rect.height - 0.5) * 14;
+      heroSvg.style.transform = `translate3d(${x}px, ${y}px, 0) scale(1.03)`;
+    });
+    heroBox.addEventListener('mouseleave', () => {
+      heroSvg.style.transform = 'translate3d(0, 0, 0) scale(1)';
+    });
+
+    /* 4. INTERSECTION OBSERVER FOR REVEALS & ANIMATED COUNTERS */
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const target = parseInt(el.dataset.target, 10);
+          const suffix = el.dataset.suffix || '';
+          const duration = 1400;
+          let start = null;
+          function step(ts) {
+            if (!start) start = ts;
+            const prog = Math.min((ts - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - prog, 3);
+            el.textContent = Math.floor(eased * target) + suffix;
+            if (prog < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+          counterObserver.unobserve(el);
+        }
+      });
+    }, { threshold: 0.3 });
+    document.querySelectorAll('.counter').forEach(el => counterObserver.observe(el));
+
+    /* 5. CHAPTER JUMP HELPER & GATHA 5-TAB SWITCHER */
+    function activateGathaTab(tabId) {
+      document.querySelectorAll('.gatha-tab-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tabId;
+        btn.className = isActive
+          ? 'gatha-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-maroon text-goldLight border border-gold shadow-md'
+          : 'gatha-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition bg-white text-ink border border-gold/35 hover:border-maroon';
+      });
+      document.querySelectorAll('.gatha-panel').forEach(panel => {
+        panel.classList.toggle('hidden', panel.id !== `gatha-panel-${tabId}`);
+      });
+    }
+    document.querySelectorAll('.gatha-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => activateGathaTab(btn.dataset.tab));
+    });
+    function jumpToSection(sectionId, gathaTab) {
+      if (gathaTab) activateGathaTab(gathaTab);
+      const target = document.getElementById(sectionId);
+      if (target) target.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /* 6. 12 EXPANDABLE BATTLES & TREATIES DOSSIERS */
+    const battlesData = [
+      { title: 'Capture of Torna (Prachandagad)', date: '1646', opp: 'Bijapur Adilshahi Garrison', detail: 'Captured at age 16 with Maval comrades; treasure discovered during repairs funded the construction of Rajgad.' },
+      { title: 'Conquest of Javali', date: 'January 1656', opp: 'Chandrarao More (Bijapur Vassal)', detail: 'Secured the forested Javali valley controlling Konkan passes, acquired Rairi (future Raigad), and commissioned Pratapgad.' },
+      { title: 'Battle of Pratapgad', date: '10 November 1659', opp: 'Afzal Khan (Bijapur)', detail: 'Outwitted Afzal Khan in the steep Koyna valley and routed his army via pre-positioned Maratha ambushes.' },
+      { title: 'Panhala Siege & Battle of Pavan Khind', date: 'July 1660', opp: 'Siddi Jauhar (Bijapur)', detail: 'Escaped Panhala at night toward Vishalgad while Baji Prabhu Deshpande and 300 Mavalas heroically held Ghod Khind.' },
+      { title: 'Battle of Umberkhind', date: '2 February 1661', opp: 'Kartalab Khan (Mughal Empire)', detail: 'Ambushed a 20,000-strong Mughal force in the narrow forested pass of Umberkhind, forcing their complete surrender.' },
+      { title: 'Lal Mahal Night Raid on Shaista Khan', date: '5 April 1663', opp: 'Shaista Khan (Mughal Viceroy)', detail: 'Audacious nocturnal stealth raid on Shaista Khan’s heavily guarded Pune camp, forcing Aurangzeb to recall him.' },
+      { title: 'First & Second Expeditions of Surat', date: '1664 & 1670', opp: 'Mughal Imperial Port', detail: 'Struck the wealthiest Mughal port to fund Swarajya’s forts and navy while strictly sparing religious sites and ordinary citizens.' },
+      { title: 'Treaty of Purandar', date: '11 June 1665', opp: 'Mirza Raja Jai Singh I (Mughal)', detail: 'Following Murarbaji Deshpande’s heroic defense, signed a tactical truce temporarily ceding 23 forts to preserve Swarajya.' },
+      { title: 'Escape from Agra', date: 'August 1666', opp: 'Emperor Aurangzeb', detail: 'Defied Aurangzeb in open court and engineered one of history’s greatest escapes from house arrest back to Raigad.' },
+      { title: 'Battle of Sinhagad', date: '4 February 1670', opp: 'Udaybhan Rathore (Mughal)', detail: 'Subhedar Tanaji Malusare scaled the sheer Donagiri cliff at night to recapture Kondhana, giving his life for Swarajya.' },
+      { title: 'Battle of Salher', date: 'February 1672', opp: 'Ikhlas Khan & Bahlol Khan (Mughal)', detail: 'First major open-field pitched battle victory by the Marathas over a massive Mughal imperial army.' },
+      { title: 'Coronation at Raigad & Dakshin Digvijay', date: '1674 & 1677–78', opp: 'Sovereign Empire & Southern Strongholds', detail: 'Crowned Chhatrapati on 6 June 1674 at Raigad; later conquered Gingee and Vellore across Karnataka and Tamil Nadu.' }
+    ];
+
+    document.getElementById('gatha-panel-battles').innerHTML = battlesData.map((b, i) => `
+      <div class="accordion-item ${i === 2 ? 'open' : ''} rounded-2xl border border-gold/35 bg-white overflow-hidden shadow-sm">
+        <button onclick="this.parentElement.classList.toggle('open')" class="w-full px-5 py-4 flex items-center justify-between gap-4 text-left hover:bg-cream/60 transition">
+          <div class="flex items-center gap-4">
+            <span class="w-8 h-8 rounded-lg bg-maroon text-goldLight font-cinzel text-xs font-bold flex items-center justify-center shrink-0">${String(i + 1).padStart(2, '0')}</span>
+            <div>
+              <h3 class="font-cinzel font-bold text-base text-ink">${b.title}</h3>
+              <span class="text-xs font-semibold text-maroon">${b.date} &bull; vs. ${b.opp}</span>
+            </div>
+          </div>
+          <span class="accordion-plus text-maroon text-xl font-bold transition-transform duration-300">+</span>
+        </button>
+        <div class="accordion-content">
+          <div class="accordion-inner">
+            <div class="px-5 pb-5 pt-2 border-t border-gold/20 text-sm text-ink/85 bg-cream/40">${b.detail}</div>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    /* 7. ASHTAPRADHAN 8-MINISTER CARDS */
+    const ashtaData = [
+      { title: 'Peshwa', holder: 'Moropant Trimbak Pingle', role: 'Prime Minister & General Administration' },
+      { title: 'Amatya', holder: 'Ramchandra Pant Amatya', role: 'Finance & Public Accounts' },
+      { title: 'Mantri', holder: 'Dattaji Trimbak Waknis', role: 'Interior, Household & Intelligence' },
+      { title: 'Sumant', holder: 'Ramchandra Trimbak Dabir', role: 'Foreign Affairs & Diplomacy' },
+      { title: 'Sachiv', holder: 'Annaji Datto', role: 'Royal Secretariat & Land Survey' },
+      { title: 'Senapati', holder: 'Hambirrao Mohite', role: 'Commander-in-Chief of the Army' },
+      { title: 'Panditrao', holder: 'Moreshwar Panditrao', role: 'Religious Affairs & Charity' },
+      { title: 'Nyayadhish', holder: 'Niraji Ravji', role: 'Chief Justice & Jurisprudence' }
+    ];
+    document.getElementById('ashta-cards-grid').innerHTML = ashtaData.map((m, i) => `
+      <div class="bg-white rounded-2xl p-5 border border-gold/40 hover:border-maroon shadow-sm transition">
+        <span class="font-cinzel text-xs font-bold text-maroon">MINISTER 0${i + 1}</span>
+        <h3 class="font-cinzel text-lg font-bold text-ink mt-1">${m.title}</h3>
+        <p class="text-xs font-semibold text-sahyadri mt-0.5">${m.holder}</p>
+        <p class="text-xs text-ink/75 mt-2 pt-2 border-t border-gold/20">${m.role}</p>
+      </div>
+    `).join('');
+
+    /* 8. SAHYADRI FORT EXPLORER (9 FORTS + LIVE SEARCH + FILTER + MONSOON SVGs) */
+    const fortsData = [
+      { id: 'raigad', name: 'Raigad Fort', type: 'Hill Fort', cat: 'Capital & Birthplace', elev: '2,700 ft (820 m)', dist: 'Raigad', year: 'Capital 1674', arch: 'Maha Darwaja, acoustic Raj Sabha, Jagadishwar Temple, Takmak Tok, Hirkani Buruj.', hist: 'Imperial capital of Swarajya and site of the 1674 Coronation and Samadhi of Shivaji Maharaj.' },
+      { id: 'pratapgad', name: 'Pratapgad Fort', type: 'Hill Fort', cat: 'Hill Forts', elev: '3,543 ft (1,080 m)', dist: 'Satara', year: 'Built 1656', arch: 'Upper Balekilla, lower ramparts, and the consecrated Bhavani Mata Temple.', hist: 'Site of the landmark Battle of Pratapgad (10 Nov 1659) defeating Afzal Khan.' },
+      { id: 'sinhagad', name: 'Sinhagad Fort', type: 'Hill Fort', cat: 'Hill Forts', elev: '4,304 ft (1,312 m)', dist: 'Pune', year: 'Recaptured 1670', arch: 'Kalyan & Pune Darwazas, Dev Take rock-cut cisterns, sheer Donagiri cliff.', hist: 'Immortalized by Subhedar Tanaji Malusare’s heroic night escalade on 4 Feb 1670.' },
+      { id: 'sindhudurg', name: 'Sindhudurg Fort', type: 'Sea Fort', cat: 'Sea Forts', elev: 'Sea Level (48 Acres)', dist: 'Malvan', year: 'Built 1664–1667', arch: '3 km zigzag walls anchored with molten lead, concealed gate, sweet-water wells.', hist: 'Naval headquarters engineered on Kurte Island to check European & Siddi powers.' },
+      { id: 'shivneri', name: 'Shivneri Fort', type: 'Hill Fort', cat: 'Capital & Birthplace', elev: '3,500 ft (1,067 m)', dist: 'Junnar, Pune', year: 'Birthplace 1630', arch: 'Seven sequential defensive gates, Shivai Devi Temple, Badami Talav.', hist: 'Sacred birthplace of Chhatrapati Shivaji Maharaj on 19 February 1630.' },
+      { id: 'torna', name: 'Torna Fort (Prachandagad)', type: 'Hill Fort', cat: 'Hill Forts', elev: '4,603 ft (1,403 m)', dist: 'Pune', year: 'Captured 1646', arch: 'Highest fort in Pune district with sweeping Zunjar Machi & Budhla Machi.', hist: 'First fort captured by 16-year-old Shivaji, igniting Hindavi Swarajya.' },
+      { id: 'rajgad', name: 'Rajgad Fort', type: 'Hill Fort', cat: 'Capital & Birthplace', elev: '4,514 ft (1,376 m)', dist: 'Pune', year: 'First Capital (26 Yrs)', arch: 'Towering Balekilla citadel flanked by Padmavati, Suvela & Sanjivani Machis.', hist: 'Served as Swarajya’s first capital for 26 years before moving to Raigad.' },
+      { id: 'panhala', name: 'Panhala Fort', type: 'Hill Fort', cat: 'Hill Forts', elev: '2,772 ft (845 m)', dist: 'Kolhapur', year: '1660 Siege', arch: '7 km ramparts, Ambarkhana granaries, Andhar Bavadi, Sajja Kothi.', hist: 'Site of the legendary 1660 monsoon escape leading to the Battle of Pavan Khind.' },
+      { id: 'vijaydurg', name: 'Vijaydurg Fort', type: 'Sea Fort', cat: 'Sea Forts', elev: 'Sea Level (17 Acres)', dist: 'Sindhudurg', year: 'Fortified 1653+', arch: 'Triple-layered stone walls, submerged underwater defense wall, inland dockyard.', hist: 'Hailed as the "Gibraltar of the East" and a vital Maratha naval base.' }
+    ];
+
+    function buildFortSVG(type, name) {
+      if (type === 'Sea Fort') {
+        return `<svg viewBox="0 0 360 210" class="w-full h-48 rounded-xl border border-gold/35" xmlns="http://www.w3.org/2000/svg">
+          <rect width="360" height="210" fill="#102935" />
+          <circle cx="295" cy="44" r="22" fill="#F3DC86" fill-opacity="0.8" />
+          <rect x="0" y="142" width="360" height="68" fill="#0B2228" />
+          <path d="M55 146 L75 108 L285 108 L305 146 Z" fill="#1D2A24" stroke="#C9A227" stroke-width="1.2" />
+          <rect x="160" y="74" width="40" height="34" fill="#16221C" stroke="#C9A227" stroke-width="1" />
+          <line x1="180" y1="74" x2="180" y2="46" stroke="#F3DC86" stroke-width="2" />
+          <path d="M180 48 L208 53 L199 59 L208 65 L180 63 Z" fill="#E65C19" />
+          <path d="M10 166 Q45 158 80 166 T150 166 T220 166 T290 166 T350 166" stroke="#C9A227" stroke-width="1.5" fill="none" />
+          <text x="16" y="196" fill="#F3DC86" font-family="Cinzel, serif" font-size="11">${name.toUpperCase()} &bull; JALDURG</text>
+        </svg>`;
+      }
+      return `<svg viewBox="0 0 360 210" class="w-full h-48 rounded-xl border border-gold/35" xmlns="http://www.w3.org/2000/svg">
+        <rect width="360" height="210" fill="#1E4620" />
+        <ellipse cx="95" cy="48" rx="70" ry="16" fill="#F5F2EB" fill-opacity="0.14" />
+        <path d="M0 210 L75 118 L155 145 L245 102 L360 158 L360 210 Z" fill="#122B14" />
+        <path d="M35 210 L115 94 L245 94 L325 210 Z" fill="#1A3B1C" />
+        <rect x="122" y="70" width="116" height="24" fill="#0F2411" stroke="#C9A227" stroke-width="1.2" />
+        <line x1="180" y1="70" x2="180" y2="40" stroke="#F3DC86" stroke-width="2" />
+        <path d="M180 42 L208 48 L199 54 L208 60 L180 58 Z" fill="#E65C19" />
+        <text x="16" y="196" fill="#F3DC86" font-family="Cinzel, serif" font-size="11">${name.toUpperCase()} &bull; GIRIDURG</text>
+      </svg>`;
+    }
+
+    let currentFortFilter = 'All';
+    let currentFortSearch = '';
+    let openFortId = 'raigad';
+
+    function renderForts() {
+      const container = document.getElementById('fort-accordion-container');
+      const filtered = fortsData.filter(f => {
+        const matchText = (f.name + f.dist + f.arch + f.hist).toLowerCase().includes(currentFortSearch.toLowerCase());
+        if (!matchText) return false;
+        if (currentFortFilter === 'All') return true;
+        if (currentFortFilter === 'Hill Forts') return f.type === 'Hill Fort';
+        if (currentFortFilter === 'Sea Forts') return f.type === 'Sea Fort';
+        return f.cat === 'Capital & Birthplace';
+      });
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="text-center py-8 text-sm text-ink/70 bg-white rounded-2xl border border-sahyadri/20">No forts match your search.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map(f => {
+        const isOpen = f.id === openFortId;
+        return `
+          <div class="accordion-item ${isOpen ? 'open' : ''} rounded-2xl overflow-hidden border border-gold/45 shadow-md">
+            <button onclick="toggleFort('${f.id}')" class="w-full bg-sahyadri hover:bg-sahyadriDark text-parchment px-5 sm:px-7 py-4 sm:py-5 flex items-center justify-between gap-4 transition-colors text-left">
+              <div class="flex flex-wrap items-center gap-3">
+                <span class="font-cinzel font-bold text-base sm:text-xl">${f.name}</span>
+                <span class="text-[11px] uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-sahyadriDark border border-gold/50 text-goldLight">${f.type}</span>
+              </div>
+              <div class="flex items-center gap-4 shrink-0">
+                <span class="hidden sm:inline text-xs text-parchment/80">${f.dist}</span>
+                <span class="w-8 h-8 rounded-full bg-sahyadriDark border border-gold/60 flex items-center justify-center text-goldLight font-bold text-lg">
+                  <span class="accordion-plus inline-block transition-transform duration-300">+</span>
+                </span>
+              </div>
+            </button>
+            <div class="accordion-content bg-white">
+              <div class="accordion-inner">
+                <div class="p-5 sm:p-7 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center border-t border-gold/30">
+                  <div class="lg:col-span-5">${buildFortSVG(f.type, f.name)}</div>
+                  <div class="lg:col-span-7 space-y-4">
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                      <div class="rounded-xl bg-parchment p-3 border border-sahyadri/15"><span class="text-[10px] uppercase text-sahyadri font-bold block">Elevation</span><span class="text-xs sm:text-sm font-semibold">${f.elev}</span></div>
+                      <div class="rounded-xl bg-parchment p-3 border border-sahyadri/15"><span class="text-[10px] uppercase text-sahyadri font-bold block">District</span><span class="text-xs sm:text-sm font-semibold">${f.dist}</span></div>
+                      <div class="col-span-2 sm:col-span-1 rounded-xl bg-parchment p-3 border border-sahyadri/15"><span class="text-[10px] uppercase text-sahyadri font-bold block">Milestone</span><span class="text-xs sm:text-sm font-semibold">${f.year}</span></div>
+                    </div>
+                    <p class="text-sm text-ink/85"><strong>Architecture:</strong> ${f.arch}</p>
+                    <p class="text-sm text-ink/85"><strong>History:</strong> ${f.hist}</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>`;
+      }).join('');
+    }
+
+    function toggleFort(id) {
+      openFortId = openFortId === id ? null : id;
+      renderForts();
+    }
+
+    document.getElementById('fort-search').addEventListener('input', (e) => {
+      currentFortSearch = e.target.value;
+      renderForts();
+    });
+    document.querySelectorAll('.fort-filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.fort-filter-btn').forEach(b => {
+          b.className = 'fort-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition bg-white text-sahyadriDark border border-sahyadri/25 hover:border-sahyadri';
+        });
+        btn.className = 'fort-filter-btn px-3.5 py-2 rounded-xl text-xs font-semibold transition bg-sahyadri text-parchment shadow-sm';
+        currentFortFilter = btn.dataset.filter;
+        renderForts();
+      });
+    });
+
+    /* 9. HORIZONTAL SCROLL-LINKED TIMELINE (1630–1680) */
+    const timelineItems = [
+      { year: '1630', title: 'Birth at Shivneri', desc: 'Born 19 Feb 1630 to Shahaji Raje & Rajmata Jijabai.' },
+      { year: '1645', title: 'Oath at Raireshwar', desc: 'Pledged Hindavi Swarajya with Maval comrades at age 15.' },
+      { year: '1646', title: 'Capture of Torna', desc: 'Captured Torna Fort (Prachandagad) at age 16.' },
+      { year: '1656', title: 'Conquest of Javali', desc: 'Secured Javali valley and commissioned Pratapgad Fort.' },
+      { year: '1657', title: 'Maratha Navy Founded', desc: 'Launched indigenous Konkan shipyards at Kalyan & Bhiwandi.' },
+      { year: '1659', title: 'Battle of Pratapgad', desc: 'Decisive victory over Bijapur general Afzal Khan.' },
+      { year: '1660', title: 'Battle of Pavan Khind', desc: 'Baji Prabhu Deshpande’s heroic stand during Panhala escape.' },
+      { year: '1663', title: 'Raid on Lal Mahal', desc: 'Audacious night raid on Mughal Viceroy Shaista Khan.' },
+      { year: '1664', title: 'Surat & Sindhudurg', desc: 'First Surat expedition and foundation of Sindhudurg Sea Fort.' },
+      { year: '1666', title: 'Great Escape from Agra', desc: 'Escaped Aurangzeb’s house arrest back to Raigad.' },
+      { year: '1670', title: 'Battle of Sinhagad', desc: 'Tanaji Malusare recaptured Kondhana at night.' },
+      { year: '1672', title: 'Battle of Salher', desc: 'First major open-field victory over a Mughal army.' },
+      { year: '1674', title: 'Rajyabhishek at Raigad', desc: 'Crowned Chhatrapati on 6 June 1674.' },
+      { year: '1677', title: 'Dakshin Digvijay', desc: 'Conquered Gingee & Vellore across southern India.' },
+      { year: '1680', title: 'Immortal Legacy', desc: 'Passed away on 3 April 1680 at Raigad Fort.' }
+    ];
+
+    const tlTrack = document.getElementById('timeline-track');
+    const tlProgress = document.getElementById('timeline-progress');
+    tlTrack.innerHTML = timelineItems.map(t => `
+      <div class="min-w-[260px] sm:min-w-[290px] snap-start rounded-2xl bg-maroon/90 border border-gold/35 p-6 hover:border-goldLight transition">
+        <span class="font-cinzel text-2xl font-extrabold text-goldLight">${t.year}</span>
+        <h3 class="font-cinzel font-bold text-lg text-white mt-2">${t.title}</h3>
+        <p class="mt-2 text-xs sm:text-sm text-cream/80 leading-relaxed">${t.desc}</p>
+      </div>
+    `).join('');
+
+    tlTrack.addEventListener('scroll', () => {
+      const max = tlTrack.scrollWidth - tlTrack.clientWidth;
+      const pct = max > 0 ? Math.max(10, (tlTrack.scrollLeft / max) * 100) : 100;
+      tlProgress.style.width = `${pct}%`;
+    });
+    document.getElementById('tl-left').addEventListener('click', () => tlTrack.scrollBy({ left: -310, behavior: 'smooth' }));
+    document.getElementById('tl-right').addEventListener('click', () => tlTrack.scrollBy({ left: 310, behavior: 'smooth' }));
+
+    /* 10. RAJMUDRA LANGUAGE TOGGLE */
+    const rajTexts = {
+      en: '"Ever-growing like the crescent moon of the first night, revered by the world, this seal of Shivaji, son of Shahaji, shines forth for the welfare of all."',
+      mr: '"प्रतिपदेच्या चंद्रकलेप्रमाणे प्रतिदिन वृद्धिंगत होणारी, जगाला वंदनीय असणारी शाहपुत्र शिवाजीची ही राजमुद्रा लोककल्याणासाठी शोभून दिसते."',
+      sa: 'Pratipach-chandralekheva vardhishnur-vishva-vandita | Shahasunoh Shivasyesha mudra bhadraya rajate ||'
+    };
+    document.querySelectorAll('.raj-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.raj-btn').forEach(b => {
+          b.className = 'raj-btn px-4 py-2 rounded-lg text-xs font-semibold transition bg-white/10 text-cream hover:bg-white/20';
+        });
+        btn.className = 'raj-btn px-4 py-2 rounded-lg text-xs font-semibold transition bg-gold text-basalt';
+        const out = document.getElementById('rajmudra-text');
+        out.textContent = rajTexts[btn.dataset.lang];
+        out.classList.toggle('font-devanagari', btn.dataset.lang === 'mr');
+      });
+    });
+
+    /* 11. 6-QUESTION SWARAJYA QUIZ */
+    const quizData = [
+      { q: 'At which temple did young Shivaji Maharaj take the oath of Hindavi Swarajya in 1645?', opts: ['Jagadishwar Temple', 'Raireshwar Temple', 'Bhavani Temple', 'Trimbakeshwar Temple'], ans: 1, exp: 'At age 15 in 1645, Shivaji Maharaj and his Maval comrades took the oath at Raireshwar Temple.' },
+      { q: 'Who led Chhatrapati Shivaji Maharaj’s elite intelligence network (Her Khate)?', opts: ['Netaji Palkar', 'Bahirji Naik', 'Hambirrao Mohite', 'Hiroji Indulkar'], ans: 1, exp: 'Bahirji Naik was the legendary chief of Maratha espionage.' },
+      { q: 'Which sea fort was engineered on Kurte Island using molten lead in its foundation?', opts: ['Vijaydurg', 'Khanderi', 'Sindhudurg', 'Suvarnadurg'], ans: 2, exp: 'Sindhudurg Fort off the Malvan coast was built between 1664 and 1667 using molten lead.' },
+      { q: 'Which fort served as the first capital of Swarajya for 26 years before Raigad?', opts: ['Torna Fort', 'Pratapgad Fort', 'Rajgad Fort', 'Panhala Fort'], ans: 2, exp: 'Rajgad Fort served as the first capital of Hindavi Swarajya for 26 years.' },
+      { q: 'Which 1672 battle marked the first major open-field Maratha victory over a Mughal army?', opts: ['Battle of Pratapgad', 'Battle of Salher', 'Battle of Umberkhind', 'Battle of Sinhagad'], ans: 1, exp: 'At the Battle of Salher (Feb 1672), Maratha forces defeated a massive Mughal imperial army in open battle.' },
+      { q: 'Who authored the classic 1715 treatise on Maratha statecraft known as Adnyapatra?', opts: ['Krishnaji Anant Sabhasad', 'Ramchandra Pant Amatya', 'Annaji Datto', 'Moropant Pingle'], ans: 1, exp: 'Ramchandra Pant Amatya codified Shivaji Maharaj’s governance and fort doctrines in the Adnyapatra.' }
+    ];
+
+    let qIdx = 0, qScore = 0, qLocked = false;
+    function loadQuestion() {
+      qLocked = false;
+      const item = quizData[qIdx];
+      document.getElementById('quiz-counter').textContent = `Question ${qIdx + 1} of ${quizData.length}`;
+      document.getElementById('quiz-score-badge').textContent = `Score: ${qScore} / ${quizData.length}`;
+      document.getElementById('quiz-question').textContent = item.q;
+      document.getElementById('quiz-explanation').classList.add('hidden');
+      document.getElementById('quiz-next-btn').classList.add('hidden');
+
+      document.getElementById('quiz-options').innerHTML = item.opts.map((opt, idx) => `
+        <button id="q-opt-${idx}" onclick="selectAnswer(${idx})" class="w-full text-left px-4 py-3.5 rounded-xl border border-gold/35 bg-cream/50 hover:bg-cream text-sm text-ink transition">${opt}</button>
+      `).join('');
+    }
+
+    function selectAnswer(choice) {
+      if (qLocked) return;
+      qLocked = true;
+      const item = quizData[qIdx];
+      if (choice === item.ans) qScore++;
+      document.getElementById('quiz-score-badge').textContent = `Score: ${qScore} / ${quizData.length}`;
+
+      item.opts.forEach((_, idx) => {
+        const btn = document.getElementById(`q-opt-${idx}`);
+        btn.disabled = true;
+        if (idx === item.ans) btn.className = 'w-full text-left px-4 py-3.5 rounded-xl border border-sahyadri bg-sahyadri/10 text-sahyadriDark font-semibold text-sm';
+        else if (idx === choice) btn.className = 'w-full text-left px-4 py-3.5 rounded-xl border border-maroon bg-maroon/10 text-maroon font-semibold text-sm';
+      });
+
+      const exp = document.getElementById('quiz-explanation');
+      exp.innerHTML = `<strong class="text-maroon">Historical Note:</strong> ${item.exp}`;
+      exp.classList.remove('hidden');
+
+      const nextBtn = document.getElementById('quiz-next-btn');
+      nextBtn.textContent = qIdx + 1 === quizData.length ? 'View Final Score →' : 'Next Question →';
+      nextBtn.classList.remove('hidden');
+    }
+
+    document.getElementById('quiz-next-btn').addEventListener('click', () => {
+      qIdx++;
+      if (qIdx < quizData.length) {
+        loadQuestion();
+      } else {
+        document.getElementById('quiz-active').classList.add('hidden');
+        document.getElementById('quiz-result').classList.remove('hidden');
+        document.getElementById('quiz-final-score').textContent = `Score: ${qScore} / ${quizData.length}`;
+        document.getElementById('quiz-final-msg').textContent = qScore >= 5
+          ? 'Outstanding! You possess a scholar’s command of Hindavi Swarajya and Chhatrapati Shivaji Maharaj’s legacy.'
+          : 'Well played! Explore the Swarajya Gatha and Sahyadri Forts sections to master every detail.';
+      }
+    });
+
+    document.getElementById('quiz-retry-btn').addEventListener('click', () => {
+      qIdx = 0; qScore = 0;
+      document.getElementById('quiz-result').classList.add('hidden');
+      document.getElementById('quiz-active').classList.remove('hidden');
+      loadQuestion();
+    });
+
+    /* INITIALIZE */
+    renderForts();
+    loadQuestion();
+  </script>
+</body>
+</html>
